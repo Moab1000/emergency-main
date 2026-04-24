@@ -1,0 +1,345 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+body {
+  font-family: var(--font-family-sans);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.5;
+}
+header {
+  height: min-content;
+  background-color: var(--color-head-bg);
+}
+#main-disclamer {
+  height: 225px;
+  background-color: var(--color-head-bg);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 2rem;
+  padding-bottom: 2%;
+  margin-bottom: var(--margin-head-bottom);
+}
+#main-disclamer-content {
+  display: flex;
+  column-gap: 1rem;
+}
+main section {
+  padding: 24px;
+  border-radius: var(--border-radius);
+}
+h1 {
+  font-size: var(--font-h1-size);
+  font-weight: var(--font-weight-bold);
+  margin: 5px 0;
+  line-height: 1.1;
+  text-align: left;
+}
+
+#instruction h1,
+#register h1 {
+  color: #000;
+  margin: 40px 0 20px 0;
+  padding: 15px 30px;
+  background-color: var(--color-head-bg);
+  font-size: var(--font-h2-size);
+}
+#instruction h1 {
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.2;
+}
+#frontpage h1 {
+  font-size: clamp(1.9rem, 3vw, 3rem);
+  text-align: left;
+  margin: 0;
+  max-width: none;
+  color: #2d1c14;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+#instruction p {
+  grid-column: 1/-1;
+  margin-bottom: 20px;
+  font-size: var(--font-h2-size);
+  line-height: 1.5rem;
+}
+.sub {
+  font-size: var(--font-sub1-size);
+  font-weight: var(--font-weight-light);
+  color: var(--color-text-inverted);
+}
+h2 {
+  font-size: clamp(1.4rem, 2vw, 2rem);
+}
+h3 {
+  font-size: clamp(1.1rem, 1.4vw, 1.3rem);
+}
+main > h1 {
+  width: calc(80% - 6rem);
+}
+/* NAVIGATION STRUCTURES */
+header > nav {
+  height: 100%;
+  background-color: var(--color-menu-bg);
+}
+nav ul {
+  list-style: none;
+}
+a {
+  font-family: var(--font-family-sans);
+}
+p {
+  max-width: 62ch;
+}
+nav a {
+  text-decoration: none;
+  color: var(--color-text);
+}
+/* Måske skal du lave en ny regel for logotype-wrapper, når du har lavet din logotype */
+#logotype-wrapper {
+  background-color: var(--color-logotype-bg);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 3.6rem;
+}
+#logotype-wrapper > a {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  margin-left: 1rem;
+}
+
+#logotype-wrapper img {
+  display: block;
+  height: 2.4rem;
+  width: auto;
+}
+/* Global menu */
+header nav li a {
+  margin: 1.5rem;
+  background-color: var(--color-link-bg);
+  color: var(--color-text);
+  font-size: var(--followup-text-size);
+  padding: 0.65rem 1rem;
+  border-radius: var(--border-radius-links);
+}
+/* Pilen efter menu-tekst */
+header > nav li > a:after {
+  content: " \2192";
+}
+/* Global menu hover effekt - Lav den om til det, du synes */
+nav a:hover {
+  background-color: var(--color-link-hover);
+}
+nav a:active {
+  background-color: var(--color-link-active);
+}
+
+#darkmode {
+  justify-self: end;
+  align-self: center;
+  max-width: max-content;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: var(--border-radius-links);
+  background-color: var(--color-link-bg);
+  color: var(--color-text-inverted);
+  cursor: pointer;
+}
+
+#frontpage main {
+  padding-bottom: 2rem;
+}
+
+#frontpage main > * {
+  margin: 1rem 0 0 0;
+}
+
+.front_hero {
+  margin: 0;
+  padding: clamp(1.4rem, 3vw, 2.4rem) clamp(1.25rem, 3vw, 2rem);
+  border-radius: var(--border-radius);
+  background-color: var(--color-head-bg);
+  color: #2d1c14;
+  overflow: hidden;
+}
+
+.front_hero_inner {
+  position: relative;
+}
+
+.hero_pizza {
+  width: min(100%, 7rem);
+  justify-self: center;
+  padding: 0.35rem;
+  border: 3px solid #3a2218;
+  border-radius: var(--border-radius);
+  filter: drop-shadow(0 0.6rem 0.9rem rgba(58, 34, 24, 0.18));
+  transform: rotate(-5deg);
+}
+
+.hero_text {
+  display: grid;
+  gap: 0.45rem;
+  align-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero_text p {
+  max-width: 62rem;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  font-weight: var(--font-weight-regular);
+  color: #3a2218;
+}
+
+#forside_opbygning,
+#forside_mobil {
+  align-items: start;
+}
+
+.venstre_kolonne,
+.hoejre_kolonne {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.info_blok,
+.info1 {
+  background-color: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  padding: 1rem;
+}
+
+.stor_blok,
+.nedre_blok,
+.stor1,
+.nedre1 {
+  align-items: center;
+}
+
+.stor_blok,
+.stor1 {
+  min-height: 24rem;
+}
+
+.nedre_blok,
+.nedre1 {
+  min-height: 24rem;
+}
+
+.medie_felt img,
+.side_panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+}
+
+.medie_felt,
+.side_panel {
+  height: 100%;
+}
+
+.stor_blok .medie_felt,
+.stor1 .medie_felt,
+.nedre_blok .side_panel,
+.nedre1 .side_panel {
+  min-height: 100%;
+}
+
+.tekst_felt,
+.tekst_panel,
+.tekst_1,
+.tekst_2 {
+  display: grid;
+  gap: 0.9rem;
+  align-content: start;
+}
+
+.tekst_felt .cta_btn,
+.tekst_panel .cta_btn,
+.tekst_1 .cta_btn,
+.tekst_2 .cta_btn {
+  justify-self: start;
+}
+
+@media (width < 900px) {
+  #darkmode {
+    display: none;
+  }
+}
+
+@media (width < 760px) {
+  #frontpage h1 {
+    max-width: none;
+  }
+
+  .front_hero {
+    padding-block: 1.5rem;
+  }
+
+  .hero_pizza {
+    width: min(40vw, 6rem);
+  }
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--color-head-bg);
+  margin-top: 3rem;
+  padding: 2rem 1rem;
+}
+
+footer nav {
+  gap: 1.5rem;
+}
+
+footer .footer_brand {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 18rem;
+}
+
+footer .footer_brand a {
+  display: block;
+  width: max-content;
+}
+
+footer .footer_brand img {
+  width: auto;
+  height: 2.6rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+footer h3 {
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+footer a {
+  display: inline-block;
+  font-size: 0.82rem;
+  padding: 0.18rem 0;
+}
+
+@media (width < 760px) {
+  footer nav {
+    align-items: start;
+  }
+}

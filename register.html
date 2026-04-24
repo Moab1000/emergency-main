@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="icon" type="image/png" href="imgs/burger.png">
+  <title>Indberet | Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html" aria-label="Forside">
+          <img src="imgs/logo.svg" alt="Emergency logo">
+        </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button id="darkmode" type="button">Dark mode</button>
+      <button class="burger" type="button" aria-label="Åbn menu">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Indberet</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <h2>Bestil fra mobilprinteren</h2>
+        <p>
+          Brug formularen til at vælge det indhold der passer til printerens skærm. Her kan du samle burger,
+          popcorn, pizzaslice, candyfloss og flere hurtige valg i en enkel bestilling.
+        </p>
+      </article>
+
+      <form id="webform">
+        <div class="form-group">
+          <label for="name">Navn</label>
+          <input id="name" name="name" type="text" placeholder="Skriv dit navn" required>
+        </div>
+
+        <div class="form-group">
+          <label for="location">Placering</label>
+          <input id="location" name="location" type="text" placeholder="Hvor er du?" required>
+        </div>
+
+        <fieldset>
+          <legend>Vælg mad fra printeren</legend>
+
+          <label for="burger">
+            <input id="burger" name="food" type="radio" value="Burger" required>
+            Burger
+          </label>
+
+          <label for="popcorn">
+            <input id="popcorn" name="food" type="radio" value="Popcorn">
+            Popcorn
+          </label>
+
+          <label for="pizzaslice">
+            <input id="pizzaslice" name="food" type="radio" value="Pizzaslice">
+            Pizzaslice
+          </label>
+
+          <label for="candyfloss">
+            <input id="candyfloss" name="food" type="radio" value="Candyfloss">
+            Candyfloss
+          </label>
+
+          <label for="taco">
+            <input id="taco" name="food" type="radio" value="Taco">
+            Taco
+          </label>
+
+          <label for="sandwich">
+            <input id="sandwich" name="food" type="radio" value="Sandwich">
+            Sandwich
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Vælg type</legend>
+
+          <label for="hurtig-snack">
+            <input id="hurtig-snack" name="type" type="radio" value="Hurtig snack" required>
+            Hurtig snack
+          </label>
+
+          <label for="noget-soedt">
+            <input id="noget-soedt" name="type" type="radio" value="Noget sødt">
+            Noget sødt
+          </label>
+
+          <label for="noget-varmt">
+            <input id="noget-varmt" name="type" type="radio" value="Noget varmt">
+            Noget varmt
+          </label>
+
+          <label for="noget-koldt">
+            <input id="noget-koldt" name="type" type="radio" value="Noget koldt">
+            Noget koldt
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ekstra valg</legend>
+
+          <label for="donut">
+            <input id="donut" name="extras" type="checkbox" value="Donut">
+            Donut
+          </label>
+
+          <label for="cookie">
+            <input id="cookie" name="extras" type="checkbox" value="Cookie">
+            Cookie
+          </label>
+
+          <label for="isvaffel">
+            <input id="isvaffel" name="extras" type="checkbox" value="Isvaffel">
+            Isvaffel
+          </label>
+
+          <label for="waffle">
+            <input id="waffle" name="extras" type="checkbox" value="Waffle">
+            Waffle
+          </label>
+
+          <label for="cupcake">
+            <input id="cupcake" name="extras" type="checkbox" value="Cupcake">
+            Cupcake
+          </label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Kort besked</label>
+          <textarea id="message" name="message" rows="5"
+            placeholder="Skriv hvis du vil have noget bestemt med"></textarea>
+        </div>
+
+        <button class="cta_btn" type="submit">Bestil</button>
+      </form>
+    </section>
+
+    <section id="form-summary">
+      <h2>Opsummering</h2>
+      <article>
+        <p class="placeholder">
+          Udfyld formularen for at se navn, placering, valgt mad, type og ekstra valg samlet her.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <nav>
+      <div class="footer_brand">
+        <a href="index.html" aria-label="Til forsiden">
+          <img src="imgs/logo.svg" alt="Emergency logo">
+        </a>
+        <p>En hurtig mobilprinter til madvalg, energi og enkle beslutninger.</p>
+      </div>
+      <ul>
+        <li><h3>Menu</h3></li>
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="instruction.html">Guide</a></li>
+        <li><a href="register.html">Indberet</a></li>
+        <li><a href="register.html#webform">Kontakt</a></li>
+      </ul>
+      <ul>
+        <li><h3>Madvalg</h3></li>
+        <li><a href="index.html#slikmand">Slikmand</a></li>
+        <li><a href="index.html#kold-energi">Kold energi</a></li>
+        <li><a href="index.html#bland-selv">Bland selv</a></li>
+        <li><a href="instruction.html#mobilprinter-guide">Print guide</a></li>
+      </ul>
+      <ul>
+        <li><h3>Hjælp</h3></li>
+        <li><a href="register.html#form-section">Send behov</a></li>
+        <li><a href="instruction.html#hotspot-info">Hotspots</a></li>
+        <li><a href="register.html#form-summary">Opsummering</a></li>
+        <li><a href="index.html#forside_mobil">Om systemet</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script src="js/burger.js"></script>
+  <script src="js/darkmode.js"></script>
+  <script src="js/form.js"></script>
+</body>
+
+</html>

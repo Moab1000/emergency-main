@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="icon" type="image/png" href="imgs/burger.png">
+  <title>Emergency mobilprinter</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html" aria-label="Forside">
+          <img src="imgs/logo.svg" alt="Emergency logo">
+        </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button id="darkmode" type="button">Dark mode</button>
+      <button class="burger" type="button" aria-label="Åbn menu">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="front_hero">
+      <div class="front_hero_inner">
+        <img class="hero_pizza" src="imgs/02_pizza_slice.svg" alt="Pizzaslice som madvalg">
+        <div class="hero_text">
+          <h1>Emergency mobilprinter</h1>
+          <p>En hurtig ide til madvalg på mobilen</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="forside_mobil" class="grid_2-1">
+      <div class="venstre_kolonne">
+        <article class="info1 stor1 grid_1-2">
+          <div class="medie_felt">
+            <img src="imgs/handheld mobile phone.webp" alt="Mobilprinter holdt i hånden">
+          </div>
+          <div class="tekst_1">
+            <h2>Hurtigkald direkte fra mobilen</h2>
+            <p>
+              Mobilprinteren kan mere end at printe. Den kan også sende et hurtigt kald til udvalgte madsteder, så
+              brugeren kan bestille noget med det samme uden at lede rundt i flere apps.
+            </p>
+            <p>
+              Siden her forklarer den enkle ide: vælg en type mad, tryk på en stor knap og få et tydeligt svar med det
+              samme.
+            </p>
+            <a href="instruction.html" class="cta_btn">Se guide</a>
+          </div>
+        </article>
+
+        <article class="info1 nedre1 grid_2-1">
+          <div class="tekst_2">
+            <h2>Et system med få valg</h2>
+            <p>
+              Nederste blok forklarer, at hele mobilprinteren er bygget til hurtige beslutninger. Du vælger mellem
+              energi, noget koldt, bland selv eller et hurtigt snackvalg.
+            </p>
+            <p>
+              Tanken er, at man ikke skal drukne i muligheder. Mobilprinteren viser kun det vigtigste og sender
+              brugeren videre med et enkelt tryk.
+            </p>
+            <a href="instruction.html" class="cta_btn">Se guide</a>
+          </div>
+          <div class="side_panel">
+            <img src="imgs/mobile phone printe.webp" alt="Mobilprinter med bestillingsmenu">
+          </div>
+        </article>
+      </div>
+
+      <aside class="højre_kolonne">
+        <article id="slikmand" class="madkort news_card">
+          <h2>Slikmand</h2>
+          <p>Et hurtigt valg med sukker og små poser, når det skal gå hurtigt.</p>
+          <img src="imgs/mobyprint1.webp" alt="Slikmand som hurtigvalg">
+
+          <button popovertarget="slikmand_pop" class="cta_btn">Læs mere</button>
+
+          <div id="slikmand_pop" class="infopop" popover>
+            <div class="pophead">
+              <p class="poplabel">Hurtigt valg</p>
+              <button class="popluk" popovertarget="slikmand_pop" aria-label="Luk popup">x</button>
+            </div>
+            <div class="popbody">
+              <h2 class="poptitel">Slikmand på få klik</h2>
+              <img class="popimg" src="imgs/mobyprint1.webp" alt="Slikmand som hurtigvalg">
+              <p>
+                Slikmand er den letteste bestilling i systemet. Mobilprinteren sender et kort kald og giver brugeren
+                få, klare valg, så man hurtigt kommer videre.
+              </p>
+              <p>
+                Denne popup forklarer den del af siden, hvor tempo og enkelhed er vigtigst. Brugeren skal ikke igennem
+                mange trin, men bare se et tydeligt valg, forstå det med det samme og kunne fortsætte videre.
+              </p>
+              <p>
+                Derfor passer Slikmand godt til ideen om mobilprinteren som et system med få muligheder, hvor en enkel
+                bestilling bliver gjort tydelig og hurtig direkte på skærmen.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article id="kold-energi" class="madkort news_card">
+          <h2>Kold Energi</h2>
+          <p>Et frisk valg med drikke og hurtig energi, når man vil videre med det samme.</p>
+          <img src="imgs/mobyprint2.webp" alt="Mobilprinter med koldt energivalg">
+          <button popovertarget="energi_pop" class="cta_btn">Læs mere</button>
+          <div id="energi_pop" class="infopop" popover>
+            <div class="pophead">
+              <p class="poplabel">Kold energi</p>
+              <button class="popluk" popovertarget="energi_pop" aria-label="Luk popup">x</button>
+            </div>
+            <div class="popbody">
+              <h2 class="poptitel">Kold energi på sekunder</h2>
+              <img class="popimg" src="imgs/mobyprint2.webp" alt="Mobilprinter med koldt energivalg">
+              <p>
+                Her giver mobilprinteren adgang til kolde drikke og hurtige valg, så brugeren kan få energi uden lange
+                menuer eller ventetid.
+              </p>
+              <p>
+                Popupen forklarer, at dette valg handler om fart og enkel adgang til noget opfriskende. Brugeren skal
+                hurtigt kunne se forskel på de forskellige typer indhold og vide hvad der passer bedst lige nu.
+              </p>
+              <p>
+                Kold energi viser derfor en anden side af systemet end slik og bland selv. Her er fokus mere på hurtig
+                energi, tydelig retning og et valg der sender brugeren videre med det samme.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article id="bland-selv" class="madkort news_card">
+          <h2>Bland Selv</h2>
+          <p>Et mere frit valg, hvor brugeren kan sammensætte noget enkelt ud fra få muligheder.</p>
+          <img src="imgs/mobyprint3.webp" alt="Mobilprinter med bland selv valg">
+          <button popovertarget="blandselv_pop" class="cta_btn">Læs mere</button>
+          <div id="blandselv_pop" class="infopop" popover>
+            <div class="pophead">
+              <p class="poplabel">Bland selv</p>
+              <button class="popluk" popovertarget="blandselv_pop" aria-label="Luk popup">x</button>
+            </div>
+            <div class="popbody">
+              <h2 class="poptitel">Bland selv uden besvær</h2>
+              <img class="popimg" src="imgs/mobyprint3.webp" alt="Mobilprinter med bland selv valg">
+              <p>
+                Brugeren får få, tydelige kombinationer at vælge imellem. Det gør bland-selv hurtigt, overskueligt og
+                let at bestille direkte fra mobilen.
+              </p>
+              <p>
+                I stedet for at vise for mange muligheder på en gang holder systemet valgene inden for en lille ramme.
+                Det betyder, at brugeren stadig føler frihed, men uden at blive forvirret af for mange trin.
+              </p>
+              <p>
+                Popupen gør derfor kortet mere tydeligt ved at forklare, at bland selv ikke er en stor menu, men en
+                enkel funktion hvor brugeren sammensætter noget hurtigt og kommer videre med få klik.
+              </p>
+            </div>
+          </div>
+        </article>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <nav>
+      <div class="footer_brand">
+        <a href="index.html" aria-label="Til forsiden">
+          <img src="imgs/logo.svg" alt="Emergency logo">
+        </a>
+        <p>En hurtig mobilprinter til madvalg, energi og enkle beslutninger.</p>
+      </div>
+      <ul>
+        <li><h3>Menu</h3></li>
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="instruction.html">Guide</a></li>
+        <li><a href="register.html">Indberet</a></li>
+        <li><a href="register.html#webform">Kontakt</a></li>
+      </ul>
+      <ul>
+        <li><h3>Madvalg</h3></li>
+        <li><a href="index.html#slikmand">Slikmand</a></li>
+        <li><a href="index.html#kold-energi">Kold energi</a></li>
+        <li><a href="index.html#bland-selv">Bland selv</a></li>
+        <li><a href="instruction.html#mobilprinter-guide">Print guide</a></li>
+      </ul>
+      <ul>
+        <li><h3>Hjælp</h3></li>
+        <li><a href="register.html#form-section">Send behov</a></li>
+        <li><a href="instruction.html#hotspot-info">Hotspots</a></li>
+        <li><a href="register.html#form-summary">Opsummering</a></li>
+        <li><a href="index.html#forside_mobil">Om systemet</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/darkmode.js"></script>
+
+</body>
+
+</html>

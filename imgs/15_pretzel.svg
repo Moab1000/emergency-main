@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="800" viewBox="0 0 900 800" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="450" cy="700" rx="200" ry="28" fill="#eadbcf"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 470 C220 430 190 340 235 270 C278 205 355 215 400 300 C425 348 420 405 380 450 C350 485 325 500 300 470 Z"
+          stroke="#9f5829" stroke-width="42"/>
+    <path d="M600 470 C680 430 710 340 665 270 C622 205 545 215 500 300 C475 348 480 405 520 450 C550 485 575 500 600 470 Z"
+          stroke="#9f5829" stroke-width="42"/>
+    <path d="M300 470 C345 525 555 525 600 470" stroke="#9f5829" stroke-width="42"/>
+    <path d="M335 362 C380 392 415 440 450 505" stroke="#9f5829" stroke-width="42"/>
+    <path d="M565 362 C520 392 485 440 450 505" stroke="#9f5829" stroke-width="42"/>
+    <circle cx="355" cy="255" r="8" fill="#f8f1d5" stroke="none"/>
+    <circle cx="398" cy="275" r="8" fill="#f8f1d5" stroke="none"/>
+    <circle cx="510" cy="265" r="8" fill="#f8f1d5" stroke="none"/>
+    <circle cx="560" cy="242" r="8" fill="#f8f1d5" stroke="none"/>
+    <circle cx="450" cy="510" r="8" fill="#f8f1d5" stroke="none"/>
+    <circle cx="600" cy="455" r="8" fill="#f8f1d5" stroke="none"/>
+  </g>
+</svg>

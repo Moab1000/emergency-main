@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="900" height="900" viewBox="0 0 900 900" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="450" cy="780" rx="220" ry="30" fill="#e9dbc9"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M450 210
+             C520 185 595 225 643 263
+             C703 312 720 396 695 470
+             C674 532 620 598 545 622
+             C490 640 423 628 375 610
+             C291 579 235 502 224 426
+             C214 354 253 280 323 242
+             C365 219 405 218 450 210 Z"
+          fill="#d7a06b" stroke="#9a6034" stroke-width="14"/>
+    <circle cx="350" cy="330" r="24" fill="#6d3e24"/>
+    <circle cx="515" cy="310" r="22" fill="#6d3e24"/>
+    <circle cx="598" cy="430" r="24" fill="#6d3e24"/>
+    <circle cx="470" cy="450" r="20" fill="#6d3e24"/>
+    <circle cx="350" cy="520" r="22" fill="#6d3e24"/>
+    <circle cx="555" cy="555" r="18" fill="#6d3e24"/>
+    <path d="M305 280 C355 240 430 230 490 245" fill="none" stroke="#e7bb8e" stroke-width="16"/>
+  </g>
+</svg>

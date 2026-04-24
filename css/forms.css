@@ -1,0 +1,133 @@
+#form-section,
+#form-summary {
+  background-color: var(--color-info-bg);
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+}
+
+#form-section {
+  display: grid;
+  gap: 1.5rem;
+}
+
+#form-info {
+  display: grid;
+  gap: 0.75rem;
+  align-content: start;
+}
+
+#webform {
+  display: grid;
+  gap: 1rem;
+  background-color: var(--color-card-bg);
+  padding: 1.25rem;
+  border-radius: var(--border-radius);
+  border: 2px solid color-mix(in srgb, var(--color-border) 80%, white);
+}
+
+.form-group {
+  display: grid;
+  gap: 0.45rem;
+}
+
+#webform > label,
+.form-group > label {
+  font-weight: var(--font-weight-medium);
+}
+
+#webform input,
+#webform textarea {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--color-input-border);
+  border-radius: var(--border-radius-links);
+  background-color: var(--color-input-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+#webform input:focus,
+#webform textarea:focus {
+  outline: 3px solid color-mix(in srgb, var(--color-input-focus) 35%, transparent);
+  border-color: var(--color-input-focus);
+}
+
+#webform input[type="checkbox"],
+#webform input[type="radio"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  padding: 0;
+  accent-color: var(--color-btn-bg);
+}
+
+#webform textarea {
+  resize: vertical;
+  min-height: 8rem;
+}
+
+#webform .cta_btn {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+
+#webform fieldset {
+  display: grid;
+  gap: 0.75rem;
+  border: 2px solid color-mix(in srgb, var(--color-border) 75%, white);
+  border-radius: var(--border-radius);
+  padding: 1rem;
+  background-color: color-mix(in srgb, var(--color-head-bg) 30%, white);
+}
+
+#webform legend {
+  padding: 0 0.35rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+}
+
+#webform fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--border-radius-links);
+  background-color: color-mix(in srgb, var(--color-card-bg) 82%, white);
+  font-weight: var(--font-weight-medium);
+}
+
+#webform fieldset label:has(input:checked) {
+  background-color: color-mix(in srgb, var(--color-btn-bg) 18%, white);
+}
+
+#form-summary h2 {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--color-headline-bg);
+  color: var(--color-text);
+  border-radius: var(--border-radius-links);
+}
+
+#form-summary p {
+  margin: 0;
+  white-space: pre-line;
+  line-height: 1.7;
+}
+
+@media (width > 700px) {
+  #form-section {
+    grid-template-columns: 1fr 1.4fr;
+    align-items: start;
+  }
+
+  #webform {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  #webform .form-group,
+  #webform fieldset,
+  #webform .cta_btn {
+    grid-column: 1 / -1;
+  }
+}

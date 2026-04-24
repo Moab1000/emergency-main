@@ -1,0 +1,224 @@
+.daily_card {
+  background-color: var(--color-card-bg);
+  display: grid;
+  grid-template-columns: 3fr 5fr;
+  gap: 10px;
+  padding: 40px 0 40px 20px;
+  border-radius: var(--border-radius);
+  height: minmax(200px, min-content);
+}
+.daily_text {
+  display: grid;
+  grid-template-rows: repeat(3, min-content);
+  gap: 10px;
+}
+.daily_text h2 {
+  background-color: var(--color-headline-bg);
+  color: var(--color-text-inverted);
+  padding: calc(1.1rem / 1.5) 0 calc(1.1rem / 2) 1rem;
+  margin: 0 0 0.5rem 0;
+}
+.daily_text p {
+  padding-right: 2rem;
+  margin: 0 0 1rem 0;
+}
+.daily_text .cta_btn {
+  justify-self: left;
+  width: 80%;
+}
+.daily_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.news_card {
+  background-color: var(--color-card-bg);
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.25rem 0;
+  height: minmax(300px, min-content);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+.news_card:nth-child(2n) {
+  background-color: var(--color-card-bg-inverted);
+}
+.news_card > * {
+  padding: 0 1.25rem;
+}
+.news_card h3 {
+  margin: 0.5rem 0 0 0;
+}
+.news_card h2 {
+  margin-top: 0.15rem;
+}
+.news_card p {
+  margin: 0 0 1rem 0;
+}
+.news_card::before {
+  content: "MADKALD";
+  background-color: var(--color-headline-bg);
+  color: var(--color-text);
+  font-size: var(--font-h3-size);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+  line-height: 1rem;
+  padding: calc(1.1rem / 1.5) 0 calc(1.1rem / 2) 0;
+}
+.news_card:first-child {
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+.news_card:last-child {
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+.hoejre_kolonne .madkort {
+  align-content: start;
+}
+
+.news_card img {
+  width: 100%;
+  height: clamp(180px, 20vw, 240px);
+  object-fit: cover;
+}
+
+.news_card .cta_btn {
+  justify-self: center;
+}
+.cta_btn {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  background-color: var(--color-cta-card-bg);
+  color: var(--color-cta-text);
+  text-decoration: none;
+  width: max-content;
+  border-radius: var(--border-radius);
+  border: 0;
+  cursor: pointer;
+  font-weight: var(--font-weight-medium);
+}
+.news_card .cta_btn {
+  background-color: var(--color-cta-card-bg);
+}
+.news_card:nth-of-type(2n) .cta_btn {
+  background-color: var(--color-cta-card-bg-inverted);
+  color: var(--color-cta-text-inverted);
+}
+.cta_btn:after {
+  content: "\2192";
+  margin-left: 1rem;
+}
+
+.infopop {
+  width: min(44rem, calc(100vw - 2rem));
+  border: 0;
+  border-radius: calc(var(--border-radius) + 4px);
+  padding: 0;
+  background-color: var(--color-info-bg);
+  color: var(--color-text);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+  margin: 0;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  max-height: min(85vh, 44rem);
+  overflow: auto;
+}
+
+.infopop::backdrop {
+  background-color: rgba(20, 18, 16, 0.45);
+}
+
+.pophead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem 0 1.25rem;
+}
+
+.poplabel {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8f5a3a;
+}
+
+.popbody {
+  display: grid;
+  gap: 1rem;
+  padding: 0.5rem 0 1.25rem 0;
+}
+
+.poptitel {
+  margin: 0;
+  line-height: 1.1;
+  padding: 0 1.25rem;
+}
+
+.popbody p {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  padding: 0 1.25rem;
+}
+
+.popimg {
+  width: 100%;
+  max-height: 32rem;
+  min-height: 20rem;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.popluk {
+  margin: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--color-border) 75%, white);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.popluk:hover {
+  background-color: color-mix(in srgb, var(--color-head-bg) 55%, white);
+}
+
+@media (width < 640px) {
+  .infopop {
+    width: calc(100vw - 1rem);
+    max-height: 88vh;
+  }
+
+  .pophead {
+    padding: 0.9rem 1rem 0 1rem;
+  }
+
+  .popbody {
+    padding: 0.35rem 0 1rem 0;
+  }
+
+  .popbody p {
+    font-size: 1rem;
+    line-height: 1.6;
+    padding: 0 1rem;
+  }
+
+  .poptitel {
+    padding: 0 1rem;
+  }
+
+  .popimg {
+    min-height: 14rem;
+    max-height: 22rem;
+  }
+}

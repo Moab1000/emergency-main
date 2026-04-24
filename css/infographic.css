@@ -1,0 +1,136 @@
+#head-txt {
+  fill: rgb(54, 54, 54);
+}
+.info-graphic,
+.info-text {
+  background-color: var(--color-info-bg);
+  padding: 20px 0;
+}
+.info-graphic {
+  border-radius: 0;
+  margin: 60px auto 80px auto;
+}
+
+.info-text {
+  align-self: start;
+  padding: 0;
+}
+
+#screen-preview {
+  pointer-events: none;
+}
+
+#Generative_Object3,
+#test,
+.old-hotspot,
+.screen-hotspot-labels {
+  display: none;
+}
+
+.hotspot-numbers circle {
+  fill: #f70606;
+  stroke: #000;
+  stroke-width: 1;
+  cursor: pointer;
+}
+
+.hotspot-numbers text {
+  fill: #fff7ef;
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+  alignment-baseline: central;
+  pointer-events: none;
+}
+
+#screen-food {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#screen-food.is-changing {
+  opacity: 0.25;
+  transform: scale(0.92);
+  transform-origin: center;
+}
+
+#requirement img {
+  max-width: 12rem;
+  margin-top: 1rem;
+  border-radius: var(--border-radius);
+}
+
+#requirement svg,
+#requirement img {
+  display: block;
+}
+.info-text > * {
+  margin: 0;
+}
+
+.info-text h2,
+.info-text article,
+.info-box {
+  margin-bottom: 1rem;
+}
+
+.info-text h2 {
+  line-height: 1.15;
+  text-align: left;
+  color: var(--color-text);
+  margin: 0 0 1rem 0;
+  padding: 1.1rem 1.25rem 0 1.25rem;
+  font-size: clamp(1.45rem, 2.2vw, 2rem);
+  background-color: var(--color-card-bg);
+  border-top-left-radius: var(--border-radius);
+  border-top-right-radius: var(--border-radius);
+  border: 1px solid color-mix(in srgb, var(--color-border) 70%, white);
+  border-bottom: 0;
+}
+.info-text h3 {
+  font-size: 0.95rem;
+  line-height: 1.2;
+  font-weight: 600;
+  margin: 0 0 0.45rem 0;
+  padding: 0;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.info-text p {
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+}
+
+.info-text article {
+  padding: 0 1.25rem 1.25rem 1.25rem;
+  background-color: var(--color-card-bg);
+  border-left: 1px solid color-mix(in srgb, var(--color-border) 70%, white);
+  border-right: 1px solid color-mix(in srgb, var(--color-border) 70%, white);
+}
+
+.info-text article .placeholder {
+  padding: 1rem;
+  background-color: color-mix(in srgb, var(--color-head-bg) 40%, white);
+  border-radius: var(--border-radius);
+}
+
+.info-box {
+  padding: 1.25rem;
+  background-color: color-mix(in srgb, var(--color-card-bg) 90%, white);
+  border-radius: var(--border-radius);
+  border: 1px solid color-mix(in srgb, var(--color-border) 65%, white);
+  box-shadow: 0 0.8rem 1.6rem rgba(58, 43, 31, 0.08);
+}
+
+.info-box:nth-of-type(2n) {
+  background-color: color-mix(in srgb, var(--color-card-bg-inverted) 75%, white);
+}
+
+@media (width > 600px) {
+  .info-text {
+    position: sticky;
+    top: 1rem;
+  }
+}

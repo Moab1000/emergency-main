@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1100" height="800" viewBox="0 0 1100 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="800" fill="#111520"/>
+  <rect x="120" y="180" width="860" height="420" rx="20" fill="#111824" stroke="#35a8ff" stroke-width="10"/>
+  <path d="M560 120 C585 75 640 55 690 75 C740 95 770 145 765 190" fill="none" stroke="#4eff67" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="560" cy="180" r="32" fill="none" stroke="#ff5050" stroke-width="8"/>
+  <path d="M560 148 C566 128 580 117 595 108" fill="none" stroke="#ff5050" stroke-width="7" stroke-linecap="round"/>
+  <text x="550" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="110" fill="#ff6277">MILKSHAKES</text>
+  <line x1="190" y1="535" x2="910" y2="535" stroke="#2e9fff" stroke-width="8" stroke-linecap="round"/>
+</svg>

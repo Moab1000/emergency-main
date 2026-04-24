@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="600" fill="#fff7ea"/>
+  <g transform="translate(130 170)" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="0" y="0" width="940" height="180" rx="34" fill="#f0e1a6" stroke="#de5b5c" stroke-width="10"/>
+    <rect x="20" y="18" width="900" height="144" rx="26" fill="#f6efd5" stroke="#6bb7d2" stroke-width="8"/>
+    <rect x="38" y="36" width="864" height="108" rx="20" fill="none" stroke="#c9a3d8" stroke-width="8"/>
+    <text x="470" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="88" font-weight="bold" fill="#cf3d2b">CANDY BAR</text>
+    <circle cx="470" cy="182" r="9" fill="#86776c"/>
+  </g>
+</svg>
